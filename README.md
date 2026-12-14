@@ -82,7 +82,7 @@ O arquivo [HOW-TO-RUN.md](HOW-TO-RUN.md) contém instruções gerais incluídas 
 Foram efetuados ajustes na página principal (Inicio) para que a navegação entre as seções seja exibida de forma que cada seção se sobreponha gradativamente sobre a seção anterior à medida que o usuário rola a tela para as seções inferiores (verticalmente) e desfazendo esse efeito gradativamente quando o usuário navega rolando a tela para cima. A intenção é propiciar uma navegação agradável para o usuário com senção de dinamismo efeito de animação na página. Foi aplicado esse efeito de sobreposição a partir da seção Missão.
 
 ## LEMBRETE IMPORTANTE PARA EXECUTAR A PÁGINA NO Localhost VIA TERMINAL:
-cd "C:\Users\elias\OneDrive\Documentos 1\REDe\HomePageHostinger\paginavrs1\apps\web"
+cd "C:\Users\elias\OneDrive\Documentos 1\REDe\HomePageHostinger\public_html\apps\web"
 $env:NODE_ENV = "development"
 $env:HOST = "127.0.0.1"
 node --conditions=development --env-file=..\..\.env server.ts
